@@ -1,0 +1,11 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.w-20.h-20 {
+    transition: transform 0.2s ease;
+}
+
+.w-20.h-20:hover {
+    transform: scale(1.1);
+}

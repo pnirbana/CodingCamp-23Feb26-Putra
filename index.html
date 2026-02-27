@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website - Project</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-blue-600">CompanyProfile.</div>
+            <div class="space-x-8 hidden md:flex">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#profile" class="hover:text-blue-600">Our Profile</a>
+                <a href="#message" class="bg-blue-600 text-white px-4 py-2 rounded-lg">Message Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="bg-blue-50 py-24 text-center">
+        <div class="container mx-auto px-6">
+            <h1 id="welcome-text" class="text-4xl md:text-6xl font-extrabold text-blue-900 mb-6">
+                Hi [Name], Welcome To Our Website
+            </h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                We provide innovative digital solutions to help businesses grow in the modern era.
+            </p>
+        </div>
+    </header>
+
+    <section id="profile" class="container mx-auto py-20 px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="bg-slate-200 aspect-video rounded-2xl flex items-center justify-center shadow-inner">
+                <span class="text-slate-400 italic font-medium">[Photo Banner Placeholder]</span>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold mb-4">About the Company</h2>
+                <p class="text-slate-600 mb-6">Established in 2026, our company focuses on providing high-quality digital services including web development, mobile applications, and IT consulting. We are committed to delivering innovative solutions and excellent customer experience.</p>
+                
+                <h3 class="text-xl font-bold mb-2">Vision & Mission</h3>
+                <p class="text-slate-600"><b>Vision:</b> To become a leading technology company that empowers businesses globally.</p>
+                <p class="text-slate-600"><b>Mission:</b> Deliver high-quality and scalable digital solutions, Maintain strong relationships with clients, and Continuously innovate with modern technology.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold mb-10">Our Headquarter</h2>
+            <div class="flex flex-wrap justify-center gap-12">
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full border-2 border-blue-600 flex items-center justify-center font-bold">JKT</div>
+                    <p class="mt-2 font-medium">Jakarta</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold">BDG</div>
+                    <p class="mt-2 font-medium">Bandung</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full border-2 border-blue-600 flex items-center justify-center font-bold">SBY</div>
+                    <p class="mt-2 font-medium">Surabaya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="message" class="container mx-auto py-20 px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg flex flex-col md:flex-row overflow-hidden border">
+            <div class="p-8 md:w-1/2">
+                <h2 class="text-2xl font-bold mb-6">Message Us</h2>
+                <form id="contactForm" class="space-y-4">
+                    <input type="text" id="form-name" placeholder="Full Name" class="w-full p-3 border rounded-lg outline-blue-500">
+                    <input type="date" id="form-birth" class="w-full p-3 border rounded-lg outline-blue-500">
+                    <div class="flex space-x-4 py-2">
+                        <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                    </div>
+                    <textarea id="form-msg" placeholder="Your E-mail, Phone Number, and Message" rows="3" class="w-full p-3 border rounded-lg outline-blue-500"></textarea>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700">Submit</button>
+                </form>
+            </div>
+            <div class="bg-slate-900 p-8 md:w-1/2 text-white">
+                <p class="text-xs text-slate-400 mb-1 uppercase font-bold">Current Time:</p>
+                <p id="clock" class="text-sm font-mono mb-8"></p>
+                <div class="space-y-4">
+                    <p class="text-xs text-slate-400 uppercase font-bold">Your Submission:</p>
+                    <div id="form-output" class="text-sm italic text-slate-400">
+                        Isi form di samping untuk melihat hasil.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-10 border-t text-slate-400 text-sm">
+        &copy; 2026 Portfolio Website. Created by Putra Nirbana Sabilillah.
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
